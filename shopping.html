@@ -1,0 +1,197 @@
+<!doctype html>
+<html>
+<head>
+<title>Shopping form</title>
+<link rel="stylesheet" href="forms-css.css">
+</head>
+<body>
+<form>
+<h3><b><i>Welcome to Amazon,to purchase products here please fill the details in the form below</i></b></h5>
+<h4><i>Please fill your personal details</i></h2>
+  <label for="username"><i>Name</i>:</label><br>
+  <input type="text" id="username" name="username"><br>
+  <label for="email"><i>Email Id</i>:</label><br>
+  <input type="email" id="email" name="pwd"><br>
+  <label for="ph.no"><i>Phone Number</i>:</label><br>
+  <input type="number" id="ph.no" name="phone"><br>
+<label for="pin"><i>Pincode</i>:</label><br>
+  <input type="text" id="pin" name="pin"><br>
+<br>
+   <h4><i>Choose your gender</i></h5>
+  <input type="radio" id="choose" name="choose">
+   <label for="choose"><i>Male</i>:</label><br>
+  <input type="radio" id="choose" name="choose">
+  <label for="choose"><i>Female</i>:</label><br>
+<input type="radio" id="choose" name="choose">
+  <label for="choose"><i>Other</i>:</label><br>
+<h4><i><b>Product selected</b></i></h4>
+<h4><i> Anarkali kurti </i></h4>
+ <img src="kurti.jpg" width="150">
+<select name="size">
+  <option value="">Select Size</option>
+  <option value="XS">XS</option>
+  <option value="S">S</option>
+  <option value="M">M</option>
+  <option value="L">L</option>
+  <option value="XL">XL</option>
+  <option value="XXL">XXL</option>
+</select>
+<select id="q1">
+ <option value="">Select quantity</option>
+<option value="0">0</option>
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+</select>
+<select name="color">
+  <option value="">Select color</option>
+  <option value="default-white">default-white</option>
+  <option value="black">black</option>
+  <option value="pink">pink</option>
+  <option value="red">red</option>
+</select>
+<b><p id="p1" data-price="499">Price : 499</p></b>
+<br>
+<h4><i>Saree</i></h4>
+<img src="saree.jpg" alt="Shoes" width="150">
+<select id="q2">
+  <option value="">Select quantity</option>
+<option value="0">0</option>
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+</select>
+<select name="color">
+  <option value="">Select color</option>
+  <option value="default-red">default-red</option>
+  <option value="black">black</option>
+  <option value="pink">pink</option>
+  <option value="red">red</option>
+</select>
+<br>
+<b><p id="p2" data-price="1200">Price : 1200</p></b>
+<h4><i>Olay body wash</i></h4>
+<img src="wash.jpg" alt="Shoes" width="150">
+<select id="q3">
+<option value="0">Select quantity</option>
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+</select>
+<b><p id="p3" data-price="750">Price : 750</p></b>
+<br>
+<h4><i>Facial tissues</i></h4>
+<img src="tissue.jpg" alt="Shoes" width="150">
+<select id="q4">
+<option value="">Select quantity</option>
+ <option value="0">0</option>
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+</select>
+<b><p id="p4" data-price="350">Price : 350</p></b>
+<br>
+<h4><i><b>Shipping details</b></i></h4>
+<label for="add"><i>Address</i>:</label><br>
+<textarea name="address" placeholder="Enter full address"></textarea><br><br>
+<label>City:</label>
+<select name="city" required>
+  <option value="">Select City</option>
+  <optgroup label="Tamil Nadu">
+    <option>Chennai</option>
+    <option>Coimbatore</option>
+    <option>Madurai</option>
+    <option>Tiruchirappalli</option>
+    <option>Salem</option>
+    <option>Erode</option>
+    <option>Tirunelveli</option>
+    <option>Vellore</option>
+    <option>Thoothukudi</option>
+    <option>Thanjavur</option>
+  </optgroup>
+  <optgroup label="Karnataka">
+    <option>Bangalore</option>
+    <option>Mysore</option>
+    <option>Mangalore</option>
+    <option>Hubli</option>
+    <option>Belgaum</option>
+  </optgroup>
+
+  <optgroup label="Maharashtra">
+    <option>Mumbai</option>
+    <option>Pune</option>
+    <option>Nagpur</option>
+    <option>Nashik</option>
+    <option>Aurangabad</option>
+  </optgroup>
+
+  <optgroup label="Kerala">
+    <option>Kochi</option>
+    <option>Thiruvananthapuram</option>
+    <option>Kozhikode</option>
+    <option>Thrissur</option>
+    <option>Alappuzha</option>
+  </optgroup>
+
+  <optgroup label="Andhra Pradesh">
+    <option>Visakhapatnam</option>
+    <option>Vijayawada</option>
+    <option>Guntur</option>
+    <option>Tirupati</option>
+    <option>Nellore</option>
+  </optgroup>
+
+  <optgroup label="Telangana">
+    <option>Hyderabad</option>
+    <option>Warangal</option>
+    <option>Nizamabad</option>
+    <option>Karimnagar</option>
+  </optgroup>
+
+  <optgroup label="Delhi">
+    <option>New Delhi</option>
+    <option>Dwarka</option>
+    <option>Rohini</option>
+    <option>Saket</option>
+  </optgroup>
+
+  <optgroup label="West Bengal">
+    <option>Kolkata</option>
+    <option>Howrah</option>
+    <option>Durgapur</option>
+    <option>Siliguri</option>
+  </optgroup>
+  <optgroup label="Uttar Pradesh">
+    <option>Lucknow</option>
+    <option>Noida</option>
+    <option>Ghaziabad</option>
+    <option>Kanpur</option>
+    <option>Agra</option>
+  </optgroup>
+</select>
+<br><br>
+<label for="total">Total price</label>
+<input type="text" id="total" name="total">
+<button type ="button" onclick="calculatebill()">Calc total</button><br>
+<br>
+<label>Payment Method:</label>
+<select name="payment" required>
+  <option value="">Select Payment</option>
+  <option value="UPI">UPI</option>
+  <option value="Cash">Cash</option>
+</select>
+<br>  
+<button type="button" onclick="checkdetails()">Submit</button>
+<br>
+</form>
+<script src="script.js"></script>
+</body>
+</html>

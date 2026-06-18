@@ -1,0 +1,187 @@
+<!doctype html>
+<html>
+<head>
+<title>Shopping form</title>
+<link rel="stylesheet" href="style2.css">
+</head>
+<body>
+<form>
+<h3><b><i>Welcome to Amazon,to purchase products here please fill the details in the form below</i></b></h5>
+<h4><i>Please fill your personal details</i></h2>
+  <label for="username"><i>Name</i>:</label><br>
+  <input type="text" id="username" name="username"><br>
+  <label for="email"><i>Email Id</i>:</label><br>
+  <input type="email" id="email" name="pwd"><br>
+  <label for="ph.no"><i>Phone Number</i>:</label><br>
+  <input type="number" id="ph.no" name="phone"><br>
+   <h4><i>Choose your gender</i></h5>
+  <input type="radio" id="choose" name="choose">
+   <label for="choose"><i>Male</i>:</label><br>
+  <input type="radio" id="choose" name="choose">
+  <label for="choose"><i>Female</i>:</label><br>
+<input type="radio" id="choose" name="choose">
+  <label for="choose"><i>Other</i>:</label><br>
+<h4><i><b>Product selected</b></i></h4>
+<h4><i> White Anarkali</i></h4>
+ <img src="kurti.jpg" width="150">
+<select name="size">
+  <option value="">Select Size</option>
+  <option value="XS">XS</option>
+  <option value="S">S</option>
+  <option value="M">M</option>
+  <option value="L">L</option>
+  <option value="XL">XL</option>
+  <option value="XXL">XXL</option>
+</select>
+<select name="quantity">
+  <option value="">Select quantity</option>
+  <option value="XS">1</option>
+  <option value="S">2</option>
+  <option value="M">3</option>
+  <option value="L">4</option>
+  <option value="XL">5</option>
+</select>
+<select name="color">
+  <option value="">Select color</option>
+  <option value="XS">default-white</option>
+  <option value="S">black</option>
+  <option value="M">pink</option>
+  <option value="L">red</option>
+</select>
+<br>
+<h4><i> Green cotton Saree</i></h4>
+<img src="saree.jpg" alt="Shoes" width="150">
+<select name="quantity">
+  <option value="">Select quantity</option>
+  <option value="XS">1</option>
+  <option value="S">2</option>
+  <option value="M">3</option>
+  <option value="L">4</option>
+  <option value="XL">5</option>
+</select>
+<select name="color">
+  <option value="">Select color</option>
+  <option value="XS">default-green</option>
+  <option value="S">black</option>
+  <option value="M">pink</option>
+  <option value="L">red</option>
+</select>
+<br>
+<h4><i>Pears body wash</i></h4>
+<img src="wash.jpg" alt="Shoes" width="150">
+<select name="quantity">
+  <option value="">Select quantity</option>
+  <option value="XS">1</option>
+  <option value="S">2</option>
+  <option value="M">3</option>
+  <option value="L">4</option>
+  <option value="XL">5</option>
+</select>
+<br>
+<h4><i>Facial tissues</i></h4>
+<img src="tissue.jpg" alt="Shoes" width="150">
+<select name="quantity">
+  <option value="">Select quantity</option>
+  <option value="XS">1</option>
+  <option value="S">2</option>
+  <option value="M">3</option>
+  <option value="L">4</option>
+  <option value="XL">5</option>
+</select>
+<br>
+<h4><i><b>Shipping details</b></i></h4>
+<label for="add"><i>Address</i>:</label><br>
+<textarea name="address" placeholder="Enter full address"></textarea><br><br>
+<label>City:</label>
+<select name="city" required>
+  <option value="">Select City</option>
+
+  <optgroup label="Tamil Nadu">
+    <option>Chennai</option>
+    <option>Coimbatore</option>
+    <option>Madurai</option>
+    <option>Tiruchirappalli</option>
+    <option>Salem</option>
+    <option>Erode</option>
+    <option>Tirunelveli</option>
+    <option>Vellore</option>
+    <option>Thoothukudi</option>
+    <option>Thanjavur</option>
+  </optgroup>
+
+  <optgroup label="Karnataka">
+    <option>Bangalore</option>
+    <option>Mysore</option>
+    <option>Mangalore</option>
+    <option>Hubli</option>
+    <option>Belgaum</option>
+  </optgroup>
+
+  <optgroup label="Maharashtra">
+    <option>Mumbai</option>
+    <option>Pune</option>
+    <option>Nagpur</option>
+    <option>Nashik</option>
+    <option>Aurangabad</option>
+  </optgroup>
+
+  <optgroup label="Kerala">
+    <option>Kochi</option>
+    <option>Thiruvananthapuram</option>
+    <option>Kozhikode</option>
+    <option>Thrissur</option>
+    <option>Alappuzha</option>
+  </optgroup>
+
+  <optgroup label="Andhra Pradesh">
+    <option>Visakhapatnam</option>
+    <option>Vijayawada</option>
+    <option>Guntur</option>
+    <option>Tirupati</option>
+    <option>Nellore</option>
+  </optgroup>
+
+  <optgroup label="Telangana">
+    <option>Hyderabad</option>
+    <option>Warangal</option>
+    <option>Nizamabad</option>
+    <option>Karimnagar</option>
+  </optgroup>
+
+  <optgroup label="Delhi">
+    <option>New Delhi</option>
+    <option>Dwarka</option>
+    <option>Rohini</option>
+    <option>Saket</option>
+  </optgroup>
+
+  <optgroup label="West Bengal">
+    <option>Kolkata</option>
+    <option>Howrah</option>
+    <option>Durgapur</option>
+    <option>Siliguri</option>
+  </optgroup>
+
+  <optgroup label="Uttar Pradesh">
+    <option>Lucknow</option>
+    <option>Noida</option>
+    <option>Ghaziabad</option>
+    <option>Kanpur</option>
+    <option>Agra</option>
+  </optgroup>
+</select>
+<br><br>
+<label for="pin"><i>Pincode</i>:</label><br>
+  <input type="text" id="pin" name="pin"><br>
+<br>  
+<label>Payment Method:</label>
+<select name="payment" required>
+  <option value="">Select Payment</option>
+  <option value="UPI">UPI</option>
+  <option value="Cash">Cash</option>
+</select>
+<br>  
+<label for="submit"><i>Pincode</i>:</label><br>
+</form>
+</body>
+</html>
